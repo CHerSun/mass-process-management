@@ -19,7 +19,7 @@ lifetime to its parent's, so an action must always cover the full subtree.
 A parent link is trusted only if the parent is older than the child - Windows
 reuses PIDs aggressively, and an orphan's ParentProcessId may name a stranger.
 
-Version 0.3. Home and releases: https://github.com/CHerSun/mass-process-management
+Version 0.3.0 - home and releases: https://github.com/CHerSun/mass-process-management
 #>
 
 function New-ProcRegex {

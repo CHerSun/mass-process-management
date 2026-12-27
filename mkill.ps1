@@ -79,7 +79,7 @@ Exit code 1 when something could not be killed ([denied] or [still running]).
 Sibling tools with the same selection and tree: mpin.ps1 (set priority + CPU
 affinity) and mps.ps1 (list). Shared code lives in _proctree.ps1.
 
-Version 0.3. Home and releases: https://github.com/CHerSun/mass-process-management
+Version 0.3.0 - home and releases: https://github.com/CHerSun/mass-process-management
 #>
 [CmdletBinding()]
 param(

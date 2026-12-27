@@ -62,7 +62,7 @@ Idempotent: re-running reports which processes were already set vs adjusted.
 Sibling tools with the same selection and tree: mps.ps1 (list only) and
 mkill.ps1 (terminate). The shared code lives in _proctree.ps1, dot-sourced from here.
 
-Version 0.3. Home and releases: https://github.com/CHerSun/mass-process-management
+Version 0.3.0 - home and releases: https://github.com/CHerSun/mass-process-management
 #>
 [CmdletBinding()]
 param(
